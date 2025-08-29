@@ -1,0 +1,5 @@
+{
+  "name": "AI Thumbnail Generator",
+  "description": "Generate custom thumbnails from a text idea or by reimagining an existing image, with optional AI-powered text overlays.",
+  "requestFramePermissions": []
+}
